@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Nasi Padang",
+    "description": "Nasi Padang adalah nasi dengan berbagai lauk khas dari Minangkabau seperti rendang dan gulai.",
+    "ingredients": ["Nasi", "Rendang", "Gulai", "Ayam Pop", "Sambal"],
+    "origin": "Sumatera Barat",
+    "image": "/img/nasi-padang.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nasi Goreng",
+    "description": "Nasi goreng adalah makanan khas Indonesia, terbuat dari nasi yang digoreng dengan bumbu-bumbu rempah.",
+    "ingredients": ["Nasi", "Telur", "Bawang Merah", "Bawang Putih", "Kecap Manis", "Cabai"],
+    "origin": "-",
+    "image": "/img/nasi-goreng.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Sate Ayam",
+    "description": "Sate ayam adalah makanan yang terbuat dari potongan daging ayam yang ditusuk dan dibakar lalu dicampur dengan bumbu kacang.",
+    "ingredients": ["Daging Ayam", "Bumbu Kacang", "Kecap Manis", "Cabai", "Bawang Merah"],
+    "origin": "Ponorogo",
+    "image": "/img/sate-ayam.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Rendang",
+    "description": "Rendang adalah masakan daging dengan bumbu rempah-rempah yang dimasak dalam waktu lama hingga empuk.",
+    "ingredients": ["Daging Sapi", "Santan", "Cabai", "Bawang Merah", "Bawang Putih", "Jahe"],
+    "origin": "Sumatera Barat",
+    "image": "/img/rendang.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Bakso",
+    "description": "Bakso adalah bola daging yang disajikan dalam kuah kaldu dengan mie dan sayuran.",
+    "ingredients": ["Daging Sapi", "Tepung Tapioka", "Mie", "Sayuran", "Kuah Kaldu"],
+    "origin": "-",
+    "image": "/img/bakso.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Gado-Gado",
+    "description": "Gado-gado adalah salad sayuran dengan bumbu kacang yang khas Indonesia.",
+    "ingredients": ["Sayuran", "Bumbu Kacang", "Tempeh", "Tahu", "Telur"],
+    "origin": "Jakarta",
+    "image": "/img/gado-gado.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Soto Ayam",
+    "description": "Soto ayam adalah sup ayam dengan bumbu rempah, berkuah kuning dan disajikan dengan nasi.",
+    "ingredients": ["Ayam", "Bawang Merah", "Bawang Putih", "Jahe", "Sereh", "Daun Jeruk", "kunyit"],
+    "origin": "Lamongan",
+    "image": "/img/soto.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Gudeg",
+    "description": "Gudeg adalah masakan nangka muda yang dimasak dengan santan dan gula jawa hingga manis.",
+    "ingredients": ["Nangka Muda", "Santan", "Gula Jawa", "Bawang Merah", "Bawang Putih"],
+    "origin": "Yogyakarta",
+    "image": "/img/gudeg.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Ayam Goreng",
+    "description": "Ayam goreng adalah ayam yang digoreng dengan bumbu rempah hingga renyah.",
+    "ingredients": ["Ayam", "Bawang Putih", "Jahe", "Kunyit", "Garam"],
+    "origin": "Jawa",
+    "image": "/img/ayam-goreng.jpg"
+  }
+]
