@@ -4,24 +4,18 @@ import data from './data.json';
 
 function App() {
 
-  // State untuk menyimpan semua data makanan
   const [foods, setFoods] = useState([]);
 
-  // State untuk menyimpan makanan yang sedang dipilih (untuk modal)
   const [selectedFood, setSelectedFood] = useState(null);
 
-  // useEffect dijalankan saat pertama kali aplikasi dirender
   useEffect(() => {
-    // Mengisi state foods dengan data JSON
     setFoods(data);
   }, []);
 
-  // Fungsi saat user mengklik salah satu makanan
   const handleFoodClick = (food) => {
     setSelectedFood(food); 
   };
 
-  // Fungsi untuk menutup modal
   const closeModal = () => {
     setSelectedFood(null); 
   };
@@ -36,11 +30,11 @@ function App() {
 
       <main className="food-list"> 
 
-        {foods.map((food) => (  // Loop untuk menampilkan semua makanan
+        {foods.map((food) => (  
           <div
-            key={food.id} //  list item React
+            key={food.id} 
             className="food-card"
-            onClick={() => handleFoodClick(food)} // Klik card → buka modal
+            onClick={() => handleFoodClick(food)} 
           >
             <img
               src={food.image}
